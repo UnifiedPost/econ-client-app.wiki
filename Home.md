@@ -1,1 +1,4 @@
-Welcome to the econ-client-app wiki!
+## Welcome to the Euroconnector client-app wiki!
+
+[Release notes](https://github.com/UnifiedPost/econ-client-app/releases)
+
