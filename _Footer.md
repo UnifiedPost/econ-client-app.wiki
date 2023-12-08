@@ -1,0 +1,1 @@
+![](https://einvoice.epay.lt/documentation/.econ-images/econ-logo.PNG)
