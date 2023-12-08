@@ -64,10 +64,10 @@ The documents table is not displayed if there is no new documents in the Inbox.
 #### Menu item | Outbox
 Select the Outbox menu item in order to handle your outgoing documents:
 
-<img src="https://einvoice.epay.lt/documentation/.econ-images/econ-outbox1.PNG" width=75%>
+<img src="https://einvoice.epay.lt/documentation/.econ-images/econ-outbox2.PNG" width=75%>
 
 The view contains 3 sections:
- - **Outbox Spool** - where to place BIS3 UBL files (documents) in order to get them send out;
+ - **Outbox Spool** - where to place BIS3 UBL files (documents) in order to get them send out. The sending engine works automatically, every X minutes, which are set in the argument "Minutes between sending documents".
  - **Sent** - where the sent documents will be moved after they are successfully sent out;
  - **Failed** - where the documents are placed if they have been failed during the sending process. The error description could be found next to the original file with the `*.json` extention.
 
