@@ -1,1 +1,1 @@
-![](https://einvoice.epay.lt/documentation/.econ-images/econ-logo1.PNG)
+<img src="https://einvoice.epay.lt/documentation/.econ-images/econ-logo1.PNG" width=15%>
